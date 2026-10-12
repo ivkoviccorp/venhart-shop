@@ -106,7 +106,8 @@ const About = () => {
             </div>
             <h3>Radno vreme</h3>
             <div className="hours-grid">
-              <p><strong>Ponedeljak - Subota:</strong> 10:00 - 20:00</p>
+              <p><strong>Ponedeljak - Petak:</strong> 12:00 - 20:00</p>
+              <p><strong>Subota:</strong> 10:00 - 16:00</p>
               <p><strong>Nedelja:</strong> Zatvoreno</p>
             </div>
           </div>
