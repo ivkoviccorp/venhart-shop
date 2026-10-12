@@ -37,7 +37,8 @@ const Footer = () => {
 
         <div className="footer-section">
           <h4>Radno vreme</h4>
-          <p>Ponedeljak - Subota: 10:00 - 20:00</p>
+          <p>Ponedeljak - Petak: 12:00 - 20:00</p>
+          <p>Subota: 10:00 - 16:00</p>
           <p>Nedelja: Zatvoreno</p>
         </div>
 
