@@ -1,0 +1,391 @@
+
+/* =====================================
+   VENHART BLACK FRIDAY 2026
+===================================== */
+
+.venhart-bf-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  padding: 40px 20px;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(212, 175, 55, 0.13),
+      transparent 65%
+    ),
+    linear-gradient(135deg, #080808, #191919, #080808);
+  border-top: 1px solid #8c713c;
+  border-bottom: 2px solid #d4af37;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Dekorativni zlatni uglovi */
+
+.venhart-bf-banner::before,
+.venhart-bf-banner::after {
+  content: '';
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.venhart-bf-banner::before {
+  top: -100px;
+  left: -100px;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 14px rgba(212, 175, 55, 0.08);
+}
+
+.venhart-bf-banner::after {
+  bottom: -100px;
+  right: -100px;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 14px rgba(212, 175, 55, 0.08);
+}
+
+.venhart-bf-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.venhart-bf-brand {
+  color: #d4af37;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 5px;
+  margin-bottom: 18px;
+}
+
+.venhart-bf-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 7px 16px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 30px;
+  color: #e8ce8b;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.venhart-bf-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #d4af37;
+  box-shadow: 0 0 10px #d4af37;
+  animation: venhartBfPulse 2s infinite;
+}
+
+.venhart-bf-title {
+  color: #ffffff;
+  font-size: clamp(30px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 6px;
+  margin: 0 0 8px;
+}
+
+.venhart-bf-offer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.venhart-bf-up-to {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 300;
+  letter-spacing: 3px;
+}
+
+.venhart-bf-percent {
+  display: inline-block;
+  color: #d4af37;
+  font-size: clamp(80px, 10vw, 130px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -4px;
+  background: linear-gradient(
+    110deg,
+    #a77a25 0%,
+    #d4af37 25%,
+    #fff1bf 50%,
+    #d4af37 75%,
+    #a77a25 100%
+  );
+  background-size: 250% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: venhartBfGold 5s linear infinite;
+}
+
+.venhart-bf-discount {
+  color: #e4c674;
+  font-size: clamp(20px, 3vw, 34px);
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.venhart-bf-description {
+  color: #f0f0f0;
+  font-size: 19px;
+  letter-spacing: 1px;
+  margin: 10px 0 22px;
+}
+
+.venhart-bf-countdown-title {
+  color: #c9c9c9;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.venhart-bf-countdown {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.venhart-bf-time-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 82px;
+  min-height: 78px;
+  padding: 10px 5px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 8px;
+}
+
+.venhart-bf-time-value {
+  color: #e5c777;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.venhart-bf-time-label {
+  color: #bbbbbb;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.venhart-bf-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 48px;
+  padding: 14px 35px;
+  background: linear-gradient(
+    110deg,
+    #c49b40,
+    #f1d58d,
+    #c49b40
+  );
+  color: #111111;
+  border: 1px solid #d4af37;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.venhart-bf-button:hover {
+  color: #111111;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 25px rgba(212, 175, 55, 0.3);
+}
+
+.venhart-bf-button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 5px;
+}
+
+.venhart-bf-button span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.venhart-bf-date {
+  color: #b5b5b5;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin: 15px 0 0;
+}
+
+/* Animacija zlatnog sjaja */
+
+.venhart-bf-shine {
+  position: absolute;
+  top: 0;
+  left: -70%;
+  width: 35%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 175, 55, 0.08),
+    transparent
+  );
+  transform: skewX(-25deg);
+  animation: venhartBfShine 8s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes venhartBfShine {
+  0%, 20% {
+    left: -70%;
+  }
+  65%, 100% {
+    left: 150%;
+  }
+}
+
+@keyframes venhartBfGold {
+  from {
+    background-position: 0% center;
+  }
+  to {
+    background-position: 250% center;
+  }
+}
+
+@keyframes venhartBfPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* TABLET I MOBILNI TELEFONI */
+
+@media (max-width: 768px) {
+  .venhart-bf-banner {
+    padding: 30px 15px;
+  }
+
+  .venhart-bf-brand {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .venhart-bf-title {
+    font-size: 36px;
+    letter-spacing: 3px;
+  }
+
+  .venhart-bf-offer {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .venhart-bf-up-to {
+    font-size: 14px;
+    letter-spacing: 4px;
+  }
+
+  .venhart-bf-percent {
+    font-size: 100px;
+  }
+
+  .venhart-bf-discount {
+    font-size: 24px;
+    letter-spacing: 5px;
+  }
+
+  .venhart-bf-description {
+    font-size: 16px;
+    margin: 12px 0 20px;
+  }
+
+  .venhart-bf-countdown {
+    gap: 8px;
+  }
+
+  .venhart-bf-time-box {
+    width: 65px;
+    min-height: 68px;
+  }
+
+  .venhart-bf-time-value {
+    font-size: 26px;
+  }
+
+  .venhart-bf-time-label {
+    font-size: 9px;
+  }
+
+  .venhart-bf-button {
+    width: 100%;
+    max-width: 320px;
+    padding: 14px 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .venhart-bf-title {
+    font-size: 29px;
+    letter-spacing: 2px;
+  }
+
+  .venhart-bf-status {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .venhart-bf-percent {
+    font-size: 85px;
+  }
+
+  .venhart-bf-time-box {
+    width: 58px;
+  }
+
+  .venhart-bf-description {
+    font-size: 14px;
+  }
+}
+
+/* Pristupačnost: smanjene animacije */
+
+@media (prefers-reduced-motion: reduce) {
+  .venhart-bf-shine,
+  .venhart-bf-percent,
+  .venhart-bf-dot {
+    animation: none;
+  }
+
+  .venhart-bf-button {
+    transition: none;
+  }
+}

@@ -6,6 +6,7 @@ import { toast } from 'react-toastify';
 import { FiShield, FiRefreshCw, FiTruck, FiCreditCard, FiCheckCircle, FiArrowRight, FiMail, FiLock } from 'react-icons/fi';
 import { FaGoogle, FaStar } from 'react-icons/fa';
 import './Home.css';
+import BlackFridayBanner from '../components/common/BlackFridayBanner';
 
 const Home = () => {
   const [featuredProducts, setFeaturedProducts] = useState([]);
@@ -173,6 +174,10 @@ const Home = () => {
 
   return (
     <div className="home">
+
+      {/* Black Friday Banner 2026 */}
+      <BlackFridayBanner />
+
       {/* Hero Section */}
       <section className="hero">
         <div className="hero-content">
