@@ -7,6 +7,7 @@ import { FiShield, FiRefreshCw, FiTruck, FiCreditCard, FiCheckCircle, FiArrowRig
 import { FaGoogle, FaStar } from 'react-icons/fa';
 import './Home.css';
 import BlackFridayBanner from '../components/common/BlackFridayBanner';
+import BlackFridayCategories from '../components/common/BlackFridayCategories';
 
 const Home = () => {
   const [featuredProducts, setFeaturedProducts] = useState([]);
@@ -176,7 +177,10 @@ const Home = () => {
     <div className="home">
 
       {/* Black Friday Banner 2026 */}
-      <BlackFridayBanner />
+<BlackFridayBanner />
+
+{/* Black Friday Categories 2026 */}
+<BlackFridayCategories />
 
       {/* Hero Section */}
       <section className="hero">

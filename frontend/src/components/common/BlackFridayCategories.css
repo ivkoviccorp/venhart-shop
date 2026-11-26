@@ -1,0 +1,268 @@
+
+/* =====================================
+   VENHART BLACK FRIDAY CATEGORIES 2026
+===================================== */
+
+.venhart-bfc-section {
+  width: 100%;
+  padding: 42px 20px 30px;
+  background: linear-gradient(
+    180deg,
+    #111111 0%,
+    #080808 100%
+  );
+  color: #ffffff;
+  border-bottom: 1px solid #8c713c;
+}
+
+.venhart-bfc-section * {
+  box-sizing: border-box;
+}
+
+.venhart-bfc-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.venhart-bfc-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.venhart-bfc-eyebrow {
+  display: block;
+  color: #d4af37;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+}
+
+.venhart-bfc-header h2 {
+  color: #ffffff;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 1px;
+  margin: 0 0 10px;
+}
+
+.venhart-bfc-header p {
+  color: #bcbcbc;
+  font-size: 14px;
+  margin: 0;
+}
+
+.venhart-bfc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.venhart-bfc-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-width: 0;
+  min-height: 170px;
+  padding: 22px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  color: #ffffff;
+  background: linear-gradient(
+    145deg,
+    #1b1b1b,
+    #101010
+  );
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 6px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.venhart-bfc-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -100%;
+  width: 55%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 175, 55, 0.09),
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: venhartBfcShine 9s ease-in-out infinite;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.venhart-bfc-card:nth-child(2n)::before {
+  animation-delay: 1.5s;
+}
+
+.venhart-bfc-card:nth-child(3n)::before {
+  animation-delay: 3s;
+}
+
+.venhart-bfc-percent {
+  display: block;
+  color: #e5c777;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin-bottom: 10px;
+}
+
+.venhart-bfc-card h3 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.venhart-bfc-link,
+.venhart-bfc-split a {
+  color: #e5c777;
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.venhart-bfc-split {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.venhart-bfc-split a {
+  padding: 8px 12px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 3px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.venhart-bfc-split a:hover {
+  background: #d4af37;
+  color: #111111;
+}
+
+.venhart-bfc-card:focus-visible,
+.venhart-bfc-split a:focus-visible {
+  outline: 2px solid #e5c777;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .venhart-bfc-card:hover {
+    transform: translateY(-4px);
+    border-color: #d4af37;
+    box-shadow: 0 8px 28px rgba(212, 175, 55, 0.12);
+  }
+}
+
+.venhart-bfc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.venhart-bfc-footer span {
+  width: 45px;
+  height: 1px;
+  background: #8c713c;
+}
+
+.venhart-bfc-footer p {
+  color: #d4af37;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-align: center;
+  margin: 0;
+}
+
+@keyframes venhartBfcShine {
+  0%, 20% {
+    left: -100%;
+  }
+
+  65%, 100% {
+    left: 150%;
+  }
+}
+
+/* Mobilni telefoni */
+
+@media (max-width: 768px) {
+  .venhart-bfc-section {
+    padding: 30px 12px 24px;
+  }
+
+  .venhart-bfc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .venhart-bfc-card {
+    min-height: 155px;
+    padding: 18px 8px;
+  }
+
+  .venhart-bfc-card h3 {
+    font-size: 13px;
+  }
+
+  .venhart-bfc-percent {
+    font-size: 42px;
+  }
+
+  .venhart-bfc-link,
+  .venhart-bfc-split a {
+    font-size: 11px;
+  }
+
+  .venhart-bfc-split {
+    gap: 5px;
+  }
+
+  .venhart-bfc-split a {
+    padding: 12px 7px;
+  }
+
+  .venhart-bfc-eyebrow {
+    letter-spacing: 2px;
+  }
+
+  .venhart-bfc-footer p {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .venhart-bfc-footer span {
+    width: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .venhart-bfc-card::before {
+    animation: none;
+  }
+
+  .venhart-bfc-card,
+  .venhart-bfc-split a {
+    transition: none;
+  }
+}
